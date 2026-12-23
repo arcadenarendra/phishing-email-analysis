@@ -1,8 +1,5 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="diagrams/case-overview-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="diagrams/case-overview-light.svg">
-  <img alt="SOC lab 02: Phishing Email Analysis and Investigation, completed controlled training case" src="diagrams/case-overview-light.svg" width="100%">
-</picture>
+![SOC lab 02: Phishing Email Analysis and Investigation, completed controlled training case](diagrams/case-overview-dark.svg#gh-dark-mode-only)
+![SOC lab 02: Phishing Email Analysis and Investigation, completed controlled training case](diagrams/case-overview-light.svg#gh-light-mode-only)
 
 # Phishing Email Analysis & Investigation
 
@@ -43,11 +40,8 @@ All authentication checks passed, but that does not verify brand ownership or sa
 
 ## 4. Investigation workflow
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="diagrams/workflow-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="diagrams/workflow-light.svg">
-  <img alt="Preserve email evidence, inspect sender and authentication headers, correlate content and links, decide SOC disposition" src="diagrams/workflow-light.svg" width="100%">
-</picture>
+![Preserve email evidence, inspect sender and authentication headers, correlate content and links, decide SOC disposition](diagrams/workflow-dark.svg#gh-dark-mode-only)
+![Preserve email evidence, inspect sender and authentication headers, correlate content and links, decide SOC disposition](diagrams/workflow-light.svg#gh-light-mode-only)
 
 ## 5. Evidence screenshots
 
