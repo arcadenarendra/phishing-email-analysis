@@ -1,0 +1,63 @@
+Return-Path: <mailer@newisty[.]cfd>
+From: Northstar <mailer@newisty[.]cfd>
+Subject: Unusual sign-in activity detected
+MIME-Version: 1.0
+Date: Wed, 23 Dec 2026 10:41:23 +0600
+Content-Type: multipart/alternative; boundary=JL2dDYRT
+Authentication-Results: mx.google.com; dkim=pass header.i=@newisty[.]cfd
+ header.s=default spf=pass (google.com: domain of mailer@newisty[.]cfd
+ designates 213[.]5[.]176[.]196 as permitted sender)
+ smtp.mailfrom=mailer@newisty[.]cfd; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=newisty[.]cfd
+X-Analysis-Notice: Sanitized derivative of the private original; indicators
+ defanged and historical
+ authentication results only.
+
+--JL2dDYRT
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+Dear User,
+
+We detected an unfamiliar sign-in attempt on your Northstar ID account. Pleas=
+e review the activity using the link below:
+
+hxxps://secure[.]northstarid[.]test/account/verify
+
+Northstar ID Security Team
+
+--
+Anonymous email from Newisty
+This message was sent through the anonymous email tool at hxxps://newisty[.]c=
+om/anonymous-email-sender. Do not reply to this address.
+To report abuse, spam, phishing, or harassment, contact us at hxxps://newisty=
+[.]com/contact-us.
+
+--JL2dDYRT
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<!DOCTYPE html><html><head><meta charset=3D"UTF-8"><meta name=3D"viewport" co=
+ntent=3D"width=3Ddevice-width, initial-scale=3D1.0"></head><body style=3D"mar=
+gin:0;padding:16px;background:#ffffff;"><div style=3D"font-family:Arial,Helve=
+tica,sans-serif;font-size:14px;color:#111827;line-height:1.6;">Dear User,<br>
+<br>
+We detected an unfamiliar sign-in attempt on your Northstar ID account. Pleas=
+e review the activity using the link below:<br>
+<br>
+hxxps://secure[.]northstarid[.]test/account/verify<br>
+<br>
+Northstar ID Security Team<hr style=3D"border:none;border-top:1px solid #e5e7=
+eb;margin:24px 0 16px;"><p style=3D"margin:0 0 8px;font-size:13px;color:#6b72=
+80;"><strong>Anonymous email from Newisty</strong></p><p style=3D"margin:0;fo=
+nt-size:12px;color:#6b7280;line-height:1.6;">This message was sent through th=
+e anonymous email tool at <a href=3D"hxxps://newisty[.]com/anonymous-email-se=
+nder" style=3D"color:#2563eb;">hxxps://newisty[.]com/anonymous-email-sender</=
+a>. Do not reply to this address.<br>To report abuse, spam, phishing, or hara=
+ssment, contact us at <a href=3D"hxxps://newisty[.]com/contact-us" style=3D"c=
+olor:#2563eb;">hxxps://newisty[.]com/contact-us</a>.</p></div></body></html>
+
+--JL2dDYRT--
+

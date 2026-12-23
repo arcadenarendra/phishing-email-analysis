@@ -1,0 +1,34 @@
+EVIDENCE  |  OFFLINE EML INSPECTION
+SHA-256: 3442a32ceb7d77133d30bf826a09e96d7714b0f0eee38ec3fda6aa4109b5fadc
+Size: 6434 bytes
+Subject: Unusual sign-in activity detected
+From: Northstar <mailer@newisty[.]cfd>
+Return-Path: mailer@newisty[.]cfd
+Reply-To: absent
+Date (UTC): 2026-12-23T04:41:23+00:00
+Recipient and message identifiers: omitted
+
+RECEIVER AUTHENTICATION  |  mx.google.com
+SPF: pass
+DKIM: pass
+DMARC: pass
+smtp.mailfrom: mailer@newisty[.]cfd
+header.i: @newisty[.]cfd
+header.s: default
+header.from: newisty[.]cfd
+DMARC policy detail: p=NONE sp=NONE dis=NONE
+SPF client IP: 213[.]5[.]176[.]196
+
+LOCAL BODY HASH CHECK  |  NOT FULL DKIM VERIFICATION
+Canonicalization: relaxed/relaxed
+Expected bh: jL7cVBu7hv1B5xpDEDEOM0jmADpRXZS6BWfnKegeN88=
+Computed bh: jL7cVBu7hv1B5xpDEDEOM0jmADpRXZS6BWfnKegeN88=
+Body hash: MATCH
+
+MIME AND URL REVIEW
+MIME types: multipart/alternative, text/plain, text/html
+Attachments: 0
+hxxps://newisty[.]com/anonymous-email-sender
+hxxps://newisty[.]com/contact-us
+hxxps://secure[.]northstarid[.]test/account/verify
+No network requests or live link interaction performed.

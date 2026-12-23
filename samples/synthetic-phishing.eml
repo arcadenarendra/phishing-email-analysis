@@ -1,0 +1,21 @@
+From: Security Notice <notice@example.test>
+To: analyst@example.test
+Date: Wed, 23 Dec 2026 10:00:00 +0000
+Subject: [SYNTHETIC] Account review requested
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="synthetic-boundary"
+
+--synthetic-boundary
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 7bit
+
+This is a sanitized synthetic training message; it is not original case evidence.
+Review the fictional account at HTTPS://portal.example.test/review.
+
+--synthetic-boundary
+Content-Type: application/octet-stream; name="training-note.txt"
+Content-Disposition: attachment; filename="training-note.txt"
+Content-Transfer-Encoding: base64
+
+U3ludGhldGljIHRyYWluaW5nIGF0dGFjaG1lbnQ7IG5vdCBtYWxpY2lvdXMgZXZpZGVuY2UuCg==
+--synthetic-boundary--

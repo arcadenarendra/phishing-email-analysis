@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 348" width="1080" height="348" font-family="system-ui, -apple-system, BlinkMacSystemFont, Segoe UI, Arial, sans-serif" role="img" aria-labelledby="title">
+<title id="title">Four-stage offline email investigation workflow</title>
+<rect x="1" y="1" width="1078" height="346" rx="8" fill="none" stroke="#d1d9e0" stroke-width="2"/>
+<text x="28" y="38" font-size="21" fill="#1f2328" font-weight="600">Investigation workflow</text>
+<path d="M28 57H1052" stroke="#d1d9e0" stroke-width="1.5"/>
+<g fill="none" stroke="#d1d9e0" stroke-width="1.5">
+<rect x="28" y="74" width="500" height="112" rx="6"/>
+<rect x="552" y="74" width="500" height="112" rx="6"/>
+<rect x="28" y="207" width="500" height="112" rx="6"/>
+<rect x="552" y="207" width="500" height="112" rx="6"/>
+</g>
+<g fill="#0969da" font-size="17" font-weight="600">
+<text x="46" y="104">01 / PRESERVE</text><text x="570" y="104">02 / INSPECT</text>
+<text x="46" y="237">03 / CORRELATE</text><text x="570" y="237">04 / DECIDE</text>
+</g>
+<g fill="#1f2328" font-size="25" font-weight="600">
+<text x="46" y="139">Original EML</text><text x="570" y="139">Email headers</text>
+<text x="46" y="272">Message content</text><text x="570" y="272">SOC disposition</text>
+</g>
+<g fill="#59636e" font-size="20">
+<text x="46" y="167">Record hash; retain original</text><text x="570" y="167">Identity, routing, authentication</text>
+<text x="46" y="300">Inspect defanged links and indicators</text><text x="570" y="300">Verdict, severity and response</text>
+</g>
+</svg>

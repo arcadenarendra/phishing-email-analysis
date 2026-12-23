@@ -1,0 +1,20 @@
+E04 | Decoded text/plain (defanged)
+
+Dear User,
+
+We detected an unfamiliar sign-in attempt on your Northstar ID account. Please review the activity using the link below:
+
+hxxps://secure[.]northstarid[.]test/account/verify
+
+Northstar ID Security Team
+
+--
+Anonymous email from Newisty
+This message was sent through the anonymous email tool at hxxps://newisty[.]com/anonymous-email-sender. Do not reply to this address.
+To report abuse, spam, phishing, or harassment, contact us at hxxps://newisty[.]com/contact-us.
+
+HTML review
+Explicit href values (provider footer):
+hxxps://newisty[.]com/anonymous-email-sender
+hxxps://newisty[.]com/contact-us
+Lure present as plain URL in HTML, not an explicit href.

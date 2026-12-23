@@ -1,0 +1,31 @@
+E02 | Selected header fields from the original EML
+Source: inbound Gmail export, received 23 Dec 2026.
+Formatting normalized and domains / IPs defanged for public documentation.
+Recipient, message IDs, trace tokens and full signatures omitted.
+This extract is not a complete message and cannot be used to reverify DKIM.
+
+From: Northstar <mailer@newisty[.]cfd>
+Return-Path: <mailer@newisty[.]cfd>
+Subject: Unusual sign-in activity detected
+Date: Wed, 23 Dec 2026 10:41:23 +0600
+Reply-To: [header absent]
+
+Authentication-Results: mx.google.com;
+    dkim=pass header.i=@newisty[.]cfd header.s=default;
+    spf=pass (domain of mailer@newisty[.]cfd designates
+        213[.]5[.]176[.]196 as permitted sender)
+        smtp.mailfrom=mailer@newisty[.]cfd;
+    dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=newisty[.]cfd
+
+Received-SPF: pass; client-ip=213[.]5[.]176[.]196
+DKIM-Signature: a=rsa-sha256; c=relaxed/relaxed;
+    d=newisty[.]cfd; s=default;
+    bh=jL7cVBu7hv1B5xpDEDEOM0jmADpRXZS6BWfnKegeN88=
+
+Received: from concepcin[.]gateway[.]enmail[.]co
+    ([213[.]5[.]176[.]196]) by mx.google.com with ESMTPS;
+    Tue, 22 Dec 2026 20:41:25 -0800 (PST)
+Received: by [Gmail internal relay]; Tue, 22 Dec 2026 20:41:26 -0800 (PST)
+
+MIME-Version: 1.0
+Content-Type: multipart/alternative

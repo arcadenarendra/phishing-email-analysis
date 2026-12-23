@@ -1,0 +1,10 @@
+# Keep original mailbox artifacts private.
+*.eml
+*.msg
+*.mbox
+private/
+raw/
+__pycache__/
+*.pyc
+!samples/
+!samples/*.eml

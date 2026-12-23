@@ -1,0 +1,7 @@
+id,type,value,role,interpretation,evidence
+I01,sender,mailer@newisty[.]cfd,Visible From and envelope sender,Authenticates as this domain not Northstar; no malicious reputation established,E02
+I02,domain,newisty[.]cfd,SPF DKIM DMARC aligned domain,Sender identity recorded by receiver; not proof of claimed brand,E02
+I03,ipv4,213[.]5[.]176[.]196,Gmail-facing sending relay,SPF authorized; infrastructure observation only,E02
+I04,url,hxxps://secure[.]northstarid[.]test/account/verify,Verification lure,Reserved test domain; no live credential endpoint,E04
+I05,domain,newisty[.]com,Provider disclosure footer,Separate service context; not a phishing indicator by itself,E04
+I06,subject,Unusual sign-in activity detected,Social-engineering context,Security themed request to review activity,E01
